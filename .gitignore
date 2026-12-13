@@ -1,0 +1,26 @@
+# KiCad 10 local history & lock files
+.history/
+~*.lck
+*.kicad_prl
+
+# KiCad backups, autosaves & cache
+*-backups/
+_autosave-*
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.000
+*.tmp
+fp-info-cache
+
+# Generated netlists & temporary outputs
+*.net
+*.xml
+
+# Fabrication files (recommended: attach gerber.zip to GitHub Releases)
+gerber/
+
+# OS files
+Thumbs.db
+.DS_Store
