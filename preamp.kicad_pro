@@ -530,7 +530,7 @@
       "netlist": "",
       "plot": "gerber/",
       "specctra_dsn": "",
-      "step": "",
+      "step": "docs/preamp.step",
       "vrml": ""
     },
     "page_layout_descr_file": ""
