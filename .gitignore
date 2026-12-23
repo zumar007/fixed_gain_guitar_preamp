@@ -20,6 +20,7 @@ fp-info-cache
 
 # Fabrication files (recommended: attach gerber.zip to GitHub Releases)
 gerber/
+gerber.zip
 
 # OS files
 Thumbs.db
